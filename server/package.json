@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/index.ts",
-    "build:client": "cd ../client && npm install && npm run build",
+    "build:client": "cd ../client && npm install --include=dev && npm run build",
     "build:bundle": "rm -rf public && cp -r ../client/dist ./public",
     "build:server": "tsc",
     "build": "npm run build:client && npm run build:bundle && npm run build:server",
