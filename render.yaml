@@ -1,0 +1,15 @@
+# Render Blueprint — connect this repo on https://render.com and Render
+# will read this file. Alternative: configure manually in the dashboard
+# with the same values.
+services:
+  - type: web
+    name: lattice
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
